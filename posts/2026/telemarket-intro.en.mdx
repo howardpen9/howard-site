@@ -1,0 +1,72 @@
+---
+title: "A lot of these modules should have been built three years ago."
+description: "This is the actual problem prediction markets are supposed to handle: what counts as a fact, who the oracle is, and who settles the truth."
+date: "2026-12-04"
+tags: ["telegram", "ton", "prediction-markets"]
+draft: false
+source_url: "https://howard-peng.xyz/2026/telemarket-intro"
+captured_at: "2026-12-04"
+lang: "en"
+---
+
+The noisiest story in the Chinese AI scene last week started with a bio line.
+
+Minako Oikawa put Dev Rel at Anthropic in her bio. On Dec 2 she wrote that she is not Anthropic's Dev Rel. As of Dec 4, that line was still there. Odaily and TechFlow already ran it as "confirmed." Grok on X answered as if it were true.
+
+This is the actual problem prediction markets are supposed to handle: what counts as a fact, who the oracle is, and who settles the truth.
+
+Models treat media citing media as evidence. People treat a bio as an official announcement. Both can be wrong.
+
+Original posts: [warmup thread](https://x.com/Howard_Pengg/status/2128731799660753144), [Introducing TeleMarket](https://x.com/Howard_Pengg/status/2128751065629925783), [follow-up](https://x.com/Howard_Pengg/status/2128767005105013214)
+
+Also posted: [t.me/telepeng/489](https://t.me/telepeng/489)
+
+## The category is already large. Settlement is the hard part.
+
+As of Dec 4, DefiLlama had $6.797B in prediction-market volume over the last 7 days. That is not $5B a day, but the category is already large, and it will only need better ways to settle what is true.
+
+That is why I wanted to introduce TeleMarket. Some posts have called it a staking product. It is not. It is a prediction market on TON. You buy Yes or No on a question, priced in GRAM.
+
+The part I find interesting is not that you can bet yes or no. It is how a question gets listed, and who calls the result.
+
+## The winning bid is not a prize
+
+You cannot just list a question. There is one auction each day. Only the winner can open that day's market.
+
+It is a bit like Nouns, and Meridian: one slot a day, and the highest bid takes it. That feels different from Polymarket, where listing is much more open. Here, the highest bidder decides whether the topic is worth existing, and takes the risk of opening it.
+
+A round lasts 24 hours. The minimum bid is 10 GRAM, and each raise has to be at least 10 GRAM. If the leading bid is 100 GRAM, the next bid has to be at least 110 GRAM.
+
+As of the official fees page on Dec 3, 2026, three more charges sit on top of the bid: a bid fee of 0.05 GRAM, which is not refunded; a publish fee starting at 0.25 GRAM, refunded if you are outbid; and an oracle fee of 100 GRAM, also refunded if you are outbid. If you do not win the round, you usually only lose that 0.05 GRAM.
+
+The winning bid is not a prize. It becomes the market's opening liquidity. The oracle is deployed at the same time, and the market starts trading.
+
+On the surface, you are opening an interesting question. In practice, you are bidding for the fee rights on that question, and you put up the liquidity first. A good question only decides whether people show up. Fees only show up if they actually trade.
+
+The official wording is that the platform takes no cut. When a trade happens, the taker pays a fee, and that fee goes to the market's creator. If there is a referrer, they split it. Makers do not pay this fee. As of Dec 3, 2026, the fees page gives the formula as fee = C × 0.04 × p × (1 − p), where C is the number of shares and p is the share price in GRAM. The fee is largest when the price is near 50%, and small when the outcome looks almost certain.
+
+At settlement, a winning share pays 1 GRAM and a losing share pays 0. If the result is Unknown, Yes and No each pay 0.5 GRAM. Unused liquidity goes back to the creator after settlement. That can be more or less than the bid, depending on how the market traded.
+
+So a high bid that wins the listing does not guarantee you earn it back. If nobody trades, the fee right is empty.
+
+## The platform does not just call the result
+
+After the market closes, the official wording is that the market's oracle settles it. Anyone can post an answer with a bond, and anyone can challenge that answer. Disputes go to a jury, where people who hold JURY vote. Some earlier markets name a wallet as the resolver instead. If that wallet gives no answer within 24 hours after close, the result is Unknown.
+
+The official Telegram channel has also warned that fake JURY tokens are being sold. It names one official contract, and says Telemarket does not run a market for JURY.
+
+GRAM is not a backdrop here. Bidding, liquidity, fees, and settlement all run through it.
+
+## Most of this should have existed in 2023
+
+What holds my attention is the mechanism itself: one topic is auctioned each day, the winner decides what gets opened, and their bid becomes the first liquidity in the book.
+
+More importantly, the Telegram ecosystem is growing, compared with 2023, three years ago, when I first heard about TON Blockchain backing it. Looking at it now, most of these modules should have been built three years ago, and the reason is obvious: once Telegram took the Payment module back and ran it itself (Telegram Money), and Durov had more top-down control, the incentive to build out the ecosystem got much bigger.
+
+Whether or not the GRAM token goes up, a healthier ecosystem means better revenue for the company. As someone who came up through the GRAM ecosystem, I'm optimistic about watching it grow properly.
+
+[https://telemarket.org/](https://telemarket.org/)
+
+[https://telemarket.org/fees](https://telemarket.org/fees)
+
+[https://t.me/telemarket](https://t.me/telemarket)
