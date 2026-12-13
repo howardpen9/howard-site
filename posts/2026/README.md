@@ -61,6 +61,8 @@ Per-essay detail (optional): top YAML in `<slug>.notes.md` — same fields as th
 
 | Date | Title | Stage | Progress | Theme | EN | notes | board |
 |------|-------|------:|----------|-------|----|-------|-------|
+| 2026-12-11 | 這可能是 Telegram 的 DeepSeek moment。錢包數要講清楚。 · [`telegram-gram-deepseek`](./telegram-gram-deepseek.mdx) | 6 live | `██████████` 100% | TON / crypto | ✓ | — | — |
+| 2026-12-11 | 智能提升，未必帶來投資者想像中的巨額回報。 · [`gavin-baker-wechat`](./gavin-baker-wechat.mdx) | 6 live | `██████████` 100% | Structure / capital | ✓ | — | — |
 | 2026-11-15 | I wouldn't just look at how much Anthropic is still losing. · [`anthropic-capital-efficiency`](./anthropic-capital-efficiency.en.mdx) | 6 live | `██████████` 100% | Structure / capital | only² | — | — |
 | 2026-11-10 | This feels like the moment the tech actually gets handed down. · [`minimax-h3-vast-comfy-first-run`](./minimax-h3-vast-comfy-first-run.en.mdx) | 6 live | `██████████` 100% | Open weights | only² | — | — |
 | 2026-11-08 | I read TON like a building. The floors are functions, not owners. · [`ton-ecosystem-floor-by-floor`](./ton-ecosystem-floor-by-floor.en.mdx) | 6 live | `██████████` 100% | TON / crypto | only² | — | — |
@@ -92,10 +94,10 @@ Per-essay detail (optional): top YAML in `<slug>.notes.md` — same fields as th
 |---------|--------|
 | xAI / X data | `what-xai-people-care-about`, `xai-voice-is-ten-people`, `attention-vs-value`, `selling-behavior-data` |
 | Verify / price / GEO | `harder-to-verify-a-person`, `priced-not-verified`, `agent-readable-websites` |
-| Structure / capital | `their-floor-was-our-ceiling`, `ai-four-layer-cake`, `anthropic-capital-efficiency` |
+| Structure / capital | `their-floor-was-our-ceiling`, `ai-four-layer-cake`, `anthropic-capital-efficiency`, `gavin-baker-wechat` |
 | Agent DX / cost | `you-dont-need-another-mcp-you-need-a-peer`, `ai-saas-as-rent`, `intent-burns-tokens` (wip) |
 | Agents / systems | `ai-flat-to-3d-agents-redesign`, `inode-postmortem` |
-| TON / crypto | `ton-ecosystem-floor-by-floor` |
+| TON / crypto | `ton-ecosystem-floor-by-floor`, `telegram-gram-deepseek` |
 | China / AI | `questmobile-china-ai-mau-2026-06` |
 | Open weights | `minimax-h3-vast-comfy-first-run` |
 
